@@ -1,0 +1,52 @@
+{
+  "language": null,
+  "pos": null,
+  "trip_type": {
+    "one_way": null,
+    "round_trip": null
+  },
+  "origin_destination": {
+    "origin": "//input[contains(@placeholder, 'Origen')]",
+    "destination": "//input[contains(@placeholder, 'Hacia')]"
+  },
+  "dates": {
+    "departure": "//input[contains(@id, 'departure')]",
+    "return": "//input[contains(@placeholder, 'Vuelta')]"
+  },
+  "passengers": null,
+  "search_button": "//button[contains(@id, 'search')]",
+  "login": {
+    "login_submit": "//button[@type='submit']"
+  },
+  "navigation": {
+    "header_links": [
+      {
+        "text": "Reservar",
+        "selector": "//a[contains(text(), 'Reservar')]",
+        "href": "https://nuxqa4.avtest.ink/es/"
+      }
+    ],
+    "footer_links": [
+      {
+        "text": "twitter",
+        "selector": "//footer//a[contains(text(), 'twitter')]",
+        "href": "https://twitter.com/avianca"
+      },
+      {
+        "text": "facebook",
+        "selector": "//footer//a[contains(text(), 'facebook')]",
+        "href": "https://es-la.facebook.com/AviancaGlobal/"
+      },
+      {
+        "text": "youtube",
+        "selector": "//footer//a[contains(text(), 'youtube')]",
+        "href": "https://www.youtube.com/user/aviancachannel"
+      },
+      {
+        "text": "instagram",
+        "selector": "//footer//a[contains(text(), 'instagram')]",
+        "href": "https://www.instagram.com/avianca/?hl=es-la"
+      }
+    ]
+  }
+}

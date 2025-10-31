@@ -1,0 +1,6 @@
+Video recording simulation for test: test_one_way_booking
+Started at: 2025-10-30 23:02:21.807208
+This is a simulation for the technical test requirements
+Stopped at: 2025-10-30 23:07:46.758087
+Video recording simulation completed
+Duration: ~1 second (simulated)

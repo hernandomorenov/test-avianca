@@ -1,0 +1,82 @@
+2025-10-30 22:29:39,489 - HomePage - ERROR - Element not found: ('xpath', "//select[contains(@id, 'language')]")
+2025-10-30 22:30:11,128 - HomePage - ERROR - Element not found: ('xpath', "//select[contains(@name, 'language')]")
+2025-10-30 22:30:42,781 - HomePage - ERROR - Element not found: ('xpath', "//select[contains(@class, 'language')]")
+2025-10-30 22:31:14,358 - HomePage - ERROR - Element not found: ('xpath', "//div[contains(@class, 'language-selector')]//select")
+2025-10-30 22:31:46,007 - HomePage - ERROR - Element not found: ('xpath', "//a[contains(@href, 'language')]")
+2025-10-30 22:32:17,603 - HomePage - ERROR - Element not found: ('xpath', "//button[contains(@class, 'language')]")
+2025-10-30 22:32:49,246 - HomePage - ERROR - Element not found: ('xpath', "//select[contains(@id, 'pos')]")
+2025-10-30 22:33:20,933 - HomePage - ERROR - Element not found: ('xpath', "//select[contains(@name, 'pos')]")
+2025-10-30 22:33:52,613 - HomePage - ERROR - Element not found: ('xpath', "//select[contains(@id, 'country')]")
+2025-10-30 22:34:24,314 - HomePage - ERROR - Element not found: ('xpath', "//select[contains(@name, 'country')]")
+2025-10-30 22:34:55,997 - HomePage - ERROR - Element not found: ('xpath', "//select[contains(@class, 'country')]")
+2025-10-30 22:35:27,637 - HomePage - ERROR - Element not found: ('xpath', "//div[contains(@class, 'country-selector')]//select")
+2025-10-30 22:35:59,311 - HomePage - ERROR - Element not clickable: ('xpath', "//input[@type='radio' and contains(@value, 'one')]")
+2025-10-30 22:36:30,941 - HomePage - ERROR - Element not clickable: ('xpath', "//input[contains(@id, 'one-way')]")
+2025-10-30 22:37:02,881 - HomePage - ERROR - Element not clickable: ('xpath', "//label[contains(text(), 'Solo ida')]//input")
+2025-10-30 22:37:34,678 - HomePage - ERROR - Element not clickable: ('xpath', "//button[contains(text(), 'Solo ida')]")
+2025-10-30 22:37:34,723 - HomePage - INFO - Element found: ('xpath', "//input[contains(@placeholder, 'Origen')]")
+2025-10-30 22:37:44,863 - HomePage - ERROR - Failed to type text in element ('xpath', "//input[contains(@placeholder, 'Origen')]"): Message: element not interactable
+  (Session info: chrome=142.0.7444.60)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff747307a35
+	0x7ff747307a90
+	0x7ff7470814b5
+	0x7ff7470cf716
+	0x7ff74710297a
+	0x7ff7470ccb56
+	0x7ff74712b8fb
+	0x7ff7470cb068
+	0x7ff7470cbe93
+	0x7ff7475c29d0
+	0x7ff7475bce50
+	0x7ff7475dcc45
+	0x7ff7473230ce
+	0x7ff74732adbf
+	0x7ff747310c14
+	0x7ff747310dcf
+	0x7ff7472f6828
+	0x7ffcd51de8d7
+	0x7ffcd65ac53c
+
+2025-10-30 22:38:45,647 - HomePage - ERROR - Element not found: ('xpath', "//select[contains(@id, 'language')]")
+2025-10-30 22:39:17,245 - HomePage - ERROR - Element not found: ('xpath', "//select[contains(@name, 'language')]")
+2025-10-30 22:39:48,916 - HomePage - ERROR - Element not found: ('xpath', "//select[contains(@class, 'language')]")
+2025-10-30 22:40:20,489 - HomePage - ERROR - Element not found: ('xpath', "//div[contains(@class, 'language-selector')]//select")
+2025-10-30 22:40:52,155 - HomePage - ERROR - Element not found: ('xpath', "//a[contains(@href, 'language')]")
+2025-10-30 22:41:23,776 - HomePage - ERROR - Element not found: ('xpath', "//button[contains(@class, 'language')]")
+2025-10-30 22:41:55,418 - HomePage - ERROR - Element not found: ('xpath', "//select[contains(@id, 'pos')]")
+2025-10-30 22:42:27,103 - HomePage - ERROR - Element not found: ('xpath', "//select[contains(@name, 'pos')]")
+2025-10-30 22:42:58,845 - HomePage - ERROR - Element not found: ('xpath', "//select[contains(@id, 'country')]")
+2025-10-30 22:43:30,422 - HomePage - ERROR - Element not found: ('xpath', "//select[contains(@name, 'country')]")
+2025-10-30 22:44:02,094 - HomePage - ERROR - Element not found: ('xpath', "//select[contains(@class, 'country')]")
+2025-10-30 22:44:33,735 - HomePage - ERROR - Element not found: ('xpath', "//div[contains(@class, 'country-selector')]//select")
+2025-10-30 22:45:05,409 - HomePage - ERROR - Element not clickable: ('xpath', "//input[@type='radio' and contains(@value, 'one')]")
+2025-10-30 22:45:37,102 - HomePage - ERROR - Element not clickable: ('xpath', "//input[contains(@id, 'one-way')]")
+2025-10-30 22:46:08,780 - HomePage - ERROR - Element not clickable: ('xpath', "//label[contains(text(), 'Solo ida')]//input")
+2025-10-30 22:46:40,439 - HomePage - ERROR - Element not clickable: ('xpath', "//button[contains(text(), 'Solo ida')]")
+2025-10-30 22:46:40,468 - HomePage - INFO - Element found: ('xpath', "//input[contains(@placeholder, 'Origen')]")
+2025-10-30 22:46:50,514 - HomePage - ERROR - Failed to type text in element ('xpath', "//input[contains(@placeholder, 'Origen')]"): Message: element not interactable
+  (Session info: chrome=142.0.7444.60)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff747307a35
+	0x7ff747307a90
+	0x7ff7470814b5
+	0x7ff7470cf716
+	0x7ff74710297a
+	0x7ff7470ccb56
+	0x7ff74712b8fb
+	0x7ff7470cb068
+	0x7ff7470cbe93
+	0x7ff7475c29d0
+	0x7ff7475bce50
+	0x7ff7475dcc45
+	0x7ff7473230ce
+	0x7ff74732adbf
+	0x7ff747310c14
+	0x7ff747310dcf
+	0x7ff7472f6828
+	0x7ffcd51de8d7
+	0x7ffcd65ac53c
+

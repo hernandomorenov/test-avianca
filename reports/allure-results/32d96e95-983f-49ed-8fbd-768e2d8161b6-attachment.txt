@@ -1,0 +1,6 @@
+Video recording simulation for test: test_website_accessibility
+Started at: 2025-10-30 21:56:36.889407
+This is a simulation for the technical test requirements
+Stopped at: 2025-10-30 21:57:09.538150
+Video recording simulation completed
+Duration: ~1 second (simulated)

@@ -1,0 +1,40 @@
+[1m[31mERROR   [0m HomePage:actions.py:23 Element not found: ('xpath', "//select[contains(@id, 'language')]")
+[1m[31mERROR   [0m HomePage:actions.py:23 Element not found: ('xpath', "//select[contains(@name, 'language')]")
+[1m[31mERROR   [0m HomePage:actions.py:23 Element not found: ('xpath', "//select[contains(@class, 'language')]")
+[1m[31mERROR   [0m HomePage:actions.py:23 Element not found: ('xpath', "//div[contains(@class, 'language-selector')]//select")
+[1m[31mERROR   [0m HomePage:actions.py:23 Element not found: ('xpath', "//a[contains(@href, 'language')]")
+[1m[31mERROR   [0m HomePage:actions.py:23 Element not found: ('xpath', "//button[contains(@class, 'language')]")
+[1m[31mERROR   [0m HomePage:actions.py:23 Element not found: ('xpath', "//select[contains(@id, 'pos')]")
+[1m[31mERROR   [0m HomePage:actions.py:23 Element not found: ('xpath', "//select[contains(@name, 'pos')]")
+[1m[31mERROR   [0m HomePage:actions.py:23 Element not found: ('xpath', "//select[contains(@id, 'country')]")
+[1m[31mERROR   [0m HomePage:actions.py:23 Element not found: ('xpath', "//select[contains(@name, 'country')]")
+[1m[31mERROR   [0m HomePage:actions.py:23 Element not found: ('xpath', "//select[contains(@class, 'country')]")
+[1m[31mERROR   [0m HomePage:actions.py:23 Element not found: ('xpath', "//div[contains(@class, 'country-selector')]//select")
+[1m[31mERROR   [0m HomePage:actions.py:33 Element not clickable: ('xpath', "//input[@type='radio' and contains(@value, 'one')]")
+[1m[31mERROR   [0m HomePage:actions.py:33 Element not clickable: ('xpath', "//input[contains(@id, 'one-way')]")
+[1m[31mERROR   [0m HomePage:actions.py:33 Element not clickable: ('xpath', "//label[contains(text(), 'Solo ida')]//input")
+[1m[31mERROR   [0m HomePage:actions.py:33 Element not clickable: ('xpath', "//button[contains(text(), 'Solo ida')]")
+[32mINFO    [0m HomePage:actions.py:20 Element found: ('xpath', "//input[contains(@placeholder, 'Origen')]")
+[1m[31mERROR   [0m HomePage:actions.py:44 Failed to type text in element ('xpath', "//input[contains(@placeholder, 'Origen')]"): Message: element not interactable
+  (Session info: chrome=142.0.7444.60)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff747307a35
+	0x7ff747307a90
+	0x7ff7470814b5
+	0x7ff7470cf716
+	0x7ff74710297a
+	0x7ff7470ccb56
+	0x7ff74712b8fb
+	0x7ff7470cb068
+	0x7ff7470cbe93
+	0x7ff7475c29d0
+	0x7ff7475bce50
+	0x7ff7475dcc45
+	0x7ff7473230ce
+	0x7ff74732adbf
+	0x7ff747310c14
+	0x7ff747310dcf
+	0x7ff7472f6828
+	0x7ffcd51de8d7
+	0x7ffcd65ac53c

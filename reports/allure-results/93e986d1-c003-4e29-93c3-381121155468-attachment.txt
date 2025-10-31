@@ -1,0 +1,8 @@
+[32mINFO    [0m HomePage:actions.py:92 Screenshot taken: reports/screenshots/initial_page_20251030_230239.png
+[31m[1mERROR   [0m HomePage:actions.py:23 Element not found: ('xpath', "//input[@type='radio' and contains(@value, 'one')]")
+[31m[1mERROR   [0m HomePage:actions.py:23 Element not found: ('xpath', "//input[contains(@id, 'one-way')]")
+[31m[1mERROR   [0m HomePage:actions.py:23 Element not found: ('xpath', "//label[contains(text(), 'Solo ida')]")
+[32mINFO    [0m HomePage:actions.py:20 Element found: ('xpath', "//input[contains(@placeholder, 'Origen') or contains(@id, 'origin') or contains(@name, 'origin')]")
+[32mINFO    [0m HomePage:actions.py:20 Element found: ('xpath', "//input[contains(@id, 'departure') or contains(@name, 'departure')]")
+[32mINFO    [0m HomePage:actions.py:92 Screenshot taken: reports/screenshots/before_search_20251030_230739.png
+[32mINFO    [0m HomePage:actions.py:92 Screenshot taken: reports/screenshots/after_search_20251030_230746.png

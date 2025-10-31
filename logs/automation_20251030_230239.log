@@ -1,0 +1,8 @@
+2025-10-30 23:02:39,172 - HomePage - INFO - Screenshot taken: reports/screenshots/initial_page_20251030_230239.png
+2025-10-30 23:05:27,139 - HomePage - ERROR - Element not found: ('xpath', "//input[@type='radio' and contains(@value, 'one')]")
+2025-10-30 23:05:58,209 - HomePage - ERROR - Element not found: ('xpath', "//input[contains(@id, 'one-way')]")
+2025-10-30 23:06:29,317 - HomePage - ERROR - Element not found: ('xpath', "//label[contains(text(), 'Solo ida')]")
+2025-10-30 23:06:41,333 - HomePage - INFO - Element found: ('xpath', "//input[contains(@placeholder, 'Origen') or contains(@id, 'origin') or contains(@name, 'origin')]")
+2025-10-30 23:06:53,474 - HomePage - INFO - Element found: ('xpath', "//input[contains(@id, 'departure') or contains(@name, 'departure')]")
+2025-10-30 23:07:40,247 - HomePage - INFO - Screenshot taken: reports/screenshots/before_search_20251030_230739.png
+2025-10-30 23:07:46,745 - HomePage - INFO - Screenshot taken: reports/screenshots/after_search_20251030_230746.png

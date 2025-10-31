@@ -1,0 +1,6 @@
+Video recording simulation for test: test_browser_setup
+Started at: 2025-10-30 21:56:58.869737
+This is a simulation for the technical test requirements
+Stopped at: 2025-10-30 21:57:11.013164
+Video recording simulation completed
+Duration: ~1 second (simulated)
